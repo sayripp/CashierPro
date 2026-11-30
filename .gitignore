@@ -1,0 +1,19 @@
+# Maven
+target/
+
+# VS Code
+.vscode/
+
+# Java
+*.class
+
+# Generated application data
+data/*
+!data/.gitkeep
+
+receipts/*
+!receipts/.gitkeep
+
+# Operating system
+.DS_Store
+Thumbs.db
